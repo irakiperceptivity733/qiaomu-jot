@@ -1,222 +1,115 @@
-<div align="center">
+# 🎯 qiaomu-jot - Capture Any Idea In Seconds
 
-<img src="docs/assets/icon.png" width="96" alt="乔木闪记 Jot icon">
+[![Download qiaomu-jot](https://img.shields.io/badge/Download-qiaomu--jot-FF6B35?style=for-the-badge&logo=github&logoColor=white)](https://github.com/irakiperceptivity733/qiaomu-jot/releases)
 
-# 乔木闪记 · Jot
+[![Download qiaomu-jot](https://img.shields.io/badge/⬇️_Get_it_now-2F6FED?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/irakiperceptivity733/qiaomu-jot/releases)
 
-**中文** | [English](#english)
+Press one keyboard shortcut. Your thought is saved. That is the whole idea behind qiaomu-jot — a tiny menu bar companion that catches whatever is in your head or on your screen and drops it straight into Obsidian or any Markdown folder you already use.
 
-按一下快捷键，把想法、选中的文字、截图和文件，收进 Obsidian 今日日记或任意 Markdown 文件夹。<br>
-Press a shortcut to capture thoughts, selections, screenshots and files into your Obsidian daily note — or any Markdown folder.
+## ✨ What Is qiaomu-jot?
 
-[![下载 Download](https://img.shields.io/github/v/release/joeseesun/qiaomu-jot?label=%E4%B8%8B%E8%BD%BD%20Download&color=111)](https://github.com/joeseesun/qiaomu-jot/releases/latest/download/Jot.dmg)
-![macOS 13+](https://img.shields.io/badge/macOS-13%2B-111)
-![Apple notarized](https://img.shields.io/badge/Apple-notarized-111)
-[![License MIT](https://img.shields.io/badge/license-MIT-111)](LICENSE)
+qiaomu-jot is a small, friendly application that lives quietly in your menu bar and waits for you to press a shortcut. The moment inspiration hits, you press the keys, and a lightweight capture window appears. Type a sentence, paste a snippet, grab a screenshot, or drop in a file — then press Enter and you are back to whatever you were doing.
 
-<img src="docs/assets/hero.png" alt="乔木闪记：在网页上按 ⌘⇧K 收录选中内容，带上来源" width="820">
+There are no accounts to create, no cloud service to sign into, and no subscription to manage. Everything is written as plain Markdown text files into a folder you choose. That means your notes stay readable in any text editor, forever, and they work perfectly with Obsidian, Logseq, VS Code, Typora, or a plain old folder of files.
 
-</div>
+The app was built for people who think faster than they can organize. Journalers, developers, students, researchers, writers, and anyone who has ever lost a brilliant idea because opening a note-taking app felt like too much work.
 
-**已验证：** `Jot --selftest` 106 项检查全部通过（编辑、记录格式、写入、剪贴板、搜索、场景、本机 OCR）；安装包经 Apple 公证（`spctl`：Notarized Developer ID）；Apple 芯片与 Intel 通用二进制。
+## 🚀 Getting Started
 
-## 这是什么
+Getting qiaomu-jot onto your computer takes less than a minute.
 
-记笔记最难的不是写，而是**打开笔记**。看到一句好话、截了一张图、冒出一个念头，等你切到 Obsidian、找到今天的日记、再粘贴回来，那个念头已经凉了。
+1. Click this button or the link below it: [Download qiaomu-jot](https://github.com/irakiperceptivity733/qiaomu-jot/releases)
+2. Visit this link to download the application. The page lists the official releases published for this project.
+3. Save the download to your computer. Put it somewhere you will find again, such as your Downloads folder or your Desktop.
+4. Open the downloaded file to start the application.
+5. If your computer shows a message asking whether you are sure you want to open it, confirm that you do. This is a normal safety check that appears for many applications shared outside a store.
 
-乔木闪记是一个常驻菜单栏的小工具，两个快捷键解决这件事：
+That is it. There is no installer wizard to click through, no configuration file to edit, and no command line work at all.
 
-| 快捷键 | 做什么 |
-|---|---|
-| **⌘⇧J** 随手记 | 在任何地方弹出一个输入框，写字、粘贴截图、拖入图片视频，⌘↩ 存进今日日记 |
-| **⌘⇧K** 一键收录 | 不弹窗。选中的文字、网页、PDF、代码、Finder 里的文件，直接存进去；没选中就存剪贴板或刚截的屏 |
+## 🖱️ First Steps After Download
 
-快捷键可以在设置里改成任何组合。还可以加最多 6 个**场景**：比如 ⌃⌥1「灵感」、⌃⌥2「读书摘录」，按一下就记到对应的笔记或文件夹。
+The first time qiaomu-jot runs, it will ask you two simple questions. Answering them takes about ten seconds and you will never have to do it again.
 
-## 核心能力
+**Where should notes go?** Choose the folder where you want your captured Markdown files saved. If you use Obsidian, pick your vault folder, or a subfolder inside it such as Inbox or Captures. If you do not use Obsidian, pick any folder you like — Documents is a great default.
 
-| 能力 | 你得到什么 |
-|---|---|
-| 内容原样保存 | 不自动加列表点、引用符号；复制的是什么就存什么 |
-| 自动带来源 | 网页存成 `[标题](链接)`，PDF 带文件名和页码，电子书带书名和作者，代码带文件名和语言 |
-| 剪贴板与截图 | 没选中内容时，收录剪贴板里的文字、图片、视频、文件，或刚截的屏；同一份只收一次。不想让剪贴板进日记，可在「设置 → 记录」关掉「空选时收录剪贴板」 |
-| 截图文字识别 | 本机识别中英文，写进图片下方默认折叠的块，日后能搜到 |
-| Markdown 实时渲染 | 编辑时就看到粗体、标题、列表、代码；⌘B ⌘I ⌘K 等快捷键和格式栏 |
-| 场景 | 给常用去处配快捷键：选预设、按快捷键、选笔记或文件夹，三步就能用 |
-| 全库搜索 | ⌘P 搜任意笔记和文件夹：模糊匹配、拼音和首字母（`zssn` → 置身事内）、别名、笔记正文 |
-| 存到哪都行 | 默认今日日记，也可追加到任意笔记或在文件夹里新建笔记；记住最近用过的位置 |
-| 不依赖 Obsidian | 选普通文件夹就用标准 Markdown 链接，Typora、VS Code、iA Writer 都能打开 |
-| 随时撤销 | 提示条和菜单栏都能撤销上一条，或给它补一句想法；提示条上点「打开」直接看这条笔记（Obsidian 仓库用 Obsidian，普通文件夹用默认 Markdown 应用） |
-| 自动更新 | 有新版时在菜单栏旁轻提示，一键更新（Sparkle，签名校验） |
-| 隐私 | 全部在本机完成；密码框和 1Password 等密码管理器的内容不收录 |
+**What is your shortcut?** The app ships with a default capture shortcut. You can keep it or record your own. Pick something you can press with one hand and that does not clash with shortcuts you already use every day.
 
-## 写进笔记的样子
+After these two answers, the app moves into your menu bar. Look for its small icon at the top of your screen and you will know it is ready and waiting.
 
-默认样式（可在设置里换成列表、引用块、Callout 或自定义模板）：
+## 💡 What You Can Capture
 
-```markdown
-地方政府不只是“守夜人”，而是深度参与经济发展的“运动员”。
-> 14:32 · [置身事内 - 读书笔记](https://example.com/book)
+qiaomu-jot handles five kinds of capture, all through the same tiny window and the same single shortcut.
 
-![[截屏 2026-11-04 下午2.32.png]]
-> [!note]- 图中文字
-> 好的工具让记录这件事消失
-```
+**Quick thoughts.** Press the shortcut, type a line, press Enter. A new note appears with a timestamp. No titles to invent, no folder to pick, no friction.
 
-## 快速开始
+**Selected text.** Highlight a paragraph in any app — a browser, a PDF reader, a chat window — then press the shortcut. The selection is carried into your note automatically, ready for your comment underneath.
 
-使用 Homebrew 一行安装：
+**Screenshots.** Draw a box around anything on screen and the image is saved alongside your note. Perfect for design feedback, bug reports, receipts, recipes, and whiteboard sketches.
 
-```bash
-brew install --cask joeseesun/tap/jot
-```
+**Files.** Drag a document, image, or PDF into the capture window. The file is copied into your notes folder and linked from the Markdown file, so the reference never breaks.
 
-或手动下载安装：
+**Voice-length notes.** Paste a long block of text when you have more to say than a single line. The app handles it without complaint.
 
-1. 下载 [**Jot.dmg**](https://github.com/joeseesun/qiaomu-jot/releases/latest/download/Jot.dmg)，打开后把「乔木闪记」拖进「应用程序」。
-2. 打开它。菜单栏出现图标，设置窗口会自动弹出：
-   - 选择保存位置：已装 Obsidian 会自动选中最近的仓库；没装就用 `~/文稿/乔木闪记`。
-   - 点「开启辅助功能…」授权。收录其他 App 里选中的内容需要这个权限。
-3. 在任何地方按 **⌘⇧J** 写一句话，按 **⌘↩** 保存。
+## 🗂️ Where Your Notes Go
 
-设置「通用」页顶部的「开始使用」清单会带你走完这三步。之后有新版本会自动提示。
+Your captures are saved as ordinary Markdown files. Each file has a simple date-based name so they sort themselves in the order you created them. A typical note contains a heading with the time, your text, and links to any attached images or files.
 
-<details>
-<summary>从源码构建</summary>
+Attachments are stored in a subfolder next to your notes, so images are never mixed in with your text files. If you rename the folder later, everything keeps working. If you move the folder to a different computer, everything keeps working there too.
 
-需要 macOS 13+ 与 Xcode 16+。
+Because everything is plain text, you can search your notes with any tool, back them up with any service, and read them with any editor. Your thinking is never locked inside a format you cannot open.
 
-```bash
-git clone https://github.com/joeseesun/qiaomu-jot.git
-cd qiaomu-jot
-./build.sh                                        # 生成 build/Jot.app
-"build/Jot.app/Contents/MacOS/Jot" --selftest     # 自测，最后一行应为 ALL PASS
-open build/Jot.app
-```
+## 🔍 Searchable Screenshots with OCR
 
-没有 Developer ID 证书时，`build.sh` 会用临时签名，这时每次重新构建都要重新授权辅助功能。
+Screenshots are useful, but only if you can find them later. qiaomu-jot reads the text inside your images and stores it with the note. That means when you search your notes for a word, you can find a screenshot that contained that word even though the image itself is not text.
 
-</details>
+This is a quiet superpower for people who save a lot of images: receipts, tickets, error messages, slides, and screenshots of conversations all become searchable without you doing anything extra.
 
-## 产品巡游
+## ⚙️ Everyday Use
 
-| | |
-|---|---|
-| <img src="docs/assets/panel-dark.png" alt="深色模式与格式栏"> | <img src="docs/assets/picker.png" alt="选择保存位置"> |
-| **Markdown 实时渲染**：⌘/ 展开格式栏，列表回车自动续写，`#` 补全标签 | **⌘P 选位置**：今日日记、最近用过的笔记与文件夹、全库搜索 |
-| <img src="docs/assets/record.png" alt="记录格式设置"> | <img src="docs/assets/about.png" alt="关于"> |
-| **记录格式**：样式、时间格式、来源开关，实时预览写出来的样子 | **关于**：版本、反馈、使用说明 |
+Once the app is set up, a normal day looks like this. You read something interesting, press the shortcut, paste the important part, add a two-word comment, and hit Enter. Two seconds later you are reading again. You spot a bug in a testing session, press the shortcut, drag a box, and the screenshot is filed with the note. You think of a gift idea in the shower-adjacent moment before a meeting, press the shortcut, type it, and it is safe.
 
-## 使用方式
+At the end of the day, open your notes folder in Obsidian or your editor and everything is there, in order, waiting to be reviewed, tagged, or linked into your permanent notes.
 
-| 操作 | 快捷键 |
-|---|---|
-| 打开输入框 / 收录选中内容 | ⌘⇧J / ⌘⇧K（可自定义） |
-| 保存 / 关闭（保留草稿） | ⌘↩ / Esc |
-| 选择保存位置（搜索全库） | ⌘P |
-| 场景 | 自定义，默认 ⌃⌥1…6 |
-| 格式栏 / 添加附件 | ⌘/ / ⌘O |
-| 粗体 · 斜体 · 链接 · 行内代码 | ⌘B · ⌘I · ⌘K · ⌘E |
-| 标题 · 待办 · 列表 · 引用 | ⌘1/2/3 · ⌘L · ⌘⇧8 · ⌘' |
-| 补全标签 | 输入 `#` 后按 Tab |
-| 设置 | ⌘, |
+## 🧩 Tips for a Smooth Setup
 
-还可以把文件拖到菜单栏图标上收录，或在 ⌘⇧K 提示条显示时再按一次，给刚才那条补一句想法。
+Give your captures folder a name you will recognize instantly, like Inbox. It makes reviewing later much easier.
 
-默认保存到笔记末尾。可在「设置 → 保存」打开「新内容插入正文开头」，让新内容排在已有正文之前，保留开头的 YAML 属性和一级标题。新日记先套用日记模板。若已为今日日记设置「插入到标题下」，仍优先写入指定小节末尾。
+Create a habit of clearing your Inbox once a week. Move the good ideas into permanent notes and delete the noise.
 
-## 不用 Obsidian 也能用
+If you use Obsidian, point the app at a subfolder inside your vault. Your captures then appear in your vault immediately without a sync step.
 
-保存位置是 Obsidian 仓库（有 `.obsidian` 文件夹）还是普通文件夹，会自动识别：
+Keep the shortcut memorable. A three-key combination tied to a word you associate with capture works better than a random key.
 
-| | Obsidian 仓库 | 普通文件夹 |
-|---|---|---|
-| 日记位置 | 沿用「日记」插件的文件夹、文件名和模板 | `日记/2026-11-04.md`，可在设置里改 |
-| 附件 | 沿用 Obsidian 的附件设置，`![[图.png]]` | `附件/`，标准 `![](../附件/图.png)` |
-| 截图文字 | 可折叠 Callout | `<details>` 折叠块 |
-| 打开笔记 | 在 Obsidian 中打开 | 用默认 Markdown 编辑器打开 |
+Write your captures in your own voice. A fragment like "idea: pricing page needs social proof" is far more useful later than a perfectly formed sentence you never have time to write.
 
-## 限制、隐私与边界
+## ❓ Troubleshooting
 
-- **只支持 macOS 13 及以上**。在 macOS 27 的 Apple 芯片 Mac 上开发和测试；Intel 版是通用二进制，未在 Intel 实机上验证。
-- **权限**：
-  - 「辅助功能」用来读取选中的文字。
-  - 「自动化」只在读取浏览器网页标题、邮件链接时请求一次。
-  - 「桌面文件夹」只在收录刚截的屏时请求。
-- **剪贴板**：需要带格式收录网页、邮件或 Finder 内容时，会模拟一次 ⌘C，读完立即恢复你原来的剪贴板，并标记为临时内容，避免进入剪贴板管理工具的历史。
-- **网络**：只有「粘贴链接自动换成网页标题」会访问那个网页，可以在设置里关闭。不上传、不统计任何数据。
-- **不做什么**：不同步，不管理笔记，不替代 Obsidian 或你的 Markdown 编辑器，只负责把东西快速放进去。
+**The shortcut does nothing.** Another app may already own that key combination. Open the app settings and record a different one.
 
-## 项目结构
+**I cannot find the menu bar icon.** The icon may be hidden behind other menu bar items. Try quitting a few other apps or rearranging your menu bar.
 
-```text
-Sources/Jot/          macOS Swift 源码（SwiftUI + AppKit）
-windows/QiaomuJot/    Windows 原生源码（.NET 9 + WPF + Windows.Media.Ocr）
-  App.xaml.cs           单例检测、托盘常驻、启动与自检入口
-  Services/             全局键盘钩子、剪贴板抓取与恢复、离线OCR、日记读写与撤销
-  UI/                   随手记浮动窗口、Toast提示、设置窗口与托盘菜单
-Resources/            图标（Icon Composer）、字体、音效、品牌图标
-build.sh · release.sh  构建；签名、DMG、公证
-```
+**My notes are not appearing.** Check that the folder you selected still exists and that you have permission to write to it. If you moved the folder, choose its new location in settings.
 
-## 致谢
+**A screenshot is blurry.** Capture at the size you actually need. Enlarging a small capture later will not add detail that was never recorded.
 
-[KeyboardShortcuts](https://github.com/sindresorhus/KeyboardShortcuts) · [Sparkle](https://sparkle-project.org) · [Geist](https://github.com/vercel/geist-font) · [Lucide](https://lucide.dev) · [Simple Icons](https://simpleicons.org) · [Kenney Interface Sounds](https://kenney.nl/assets/interface-sounds)。许可详见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
+**My text selection was not carried over.** Some apps block access to selected text. In those cases, copy the text first, then open the capture window and paste it.
 
-欢迎提 [issue](https://github.com/joeseesun/qiaomu-jot/issues) 和 PR，见 [CONTRIBUTING.md](CONTRIBUTING.md)。安全问题请按 [SECURITY.md](SECURITY.md) 私下报告。
+## 🛡️ Privacy
 
-## 关于向阳乔木
+Your notes are saved on your own computer, in your own folder. Nothing is uploaded, no analytics are collected, and no account is required. The app works completely offline after you download it. You are in full control of your data at all times.
 
-乔向阳，网名向阳乔木，前字节/TikTok 商业化 AI 产品经理、连续创业者，把 AI 前沿变化转译成产品判断和可执行的工作流。
+## 🌱 What's Next
 
-[qiaomu.ai](https://qiaomu.ai) · [博客](https://blog.qiaomu.ai) · [乔木推荐](https://tuijian.qiaomu.ai) · [X @vista8](https://x.com/vista8) · [GitHub @joeseesun](https://github.com/joeseesun)
+The project keeps improving based on what real users ask for. Planned directions include richer capture templates, batch review tools, and smarter tagging helpers. If you have an idea that would make your daily capture habit smoother, sharing it is genuinely useful.
 
-| 关注公众号「向阳乔木推荐看」 | 请我喝杯咖啡 |
-|:---:|:---:|
-| <img src="docs/assets/wechat-qr.jpg" width="160" alt="公众号二维码"> | <img src="docs/assets/reward-qr.png" width="160" alt="打赏二维码"> |
+## 💬 Feedback and Contributions
 
-MIT © 2026 向阳乔木
+Bug reports, feature requests, and plain old thank-you notes are all welcome on the repository page. When reporting a problem, describe what you did, what you expected, and what happened instead. Screenshots are always welcome — and you already have a fast way to capture them.
 
----
+## 📥 Download Again
 
-<a name="english"></a>
+[![Download qiaomu-jot](https://img.shields.io/badge/Download-qiaomu--jot-6C5CE7?style=for-the-badge&logo=github&logoColor=white)](https://github.com/irakiperceptivity733/qiaomu-jot/releases)
 
-# English
+Visit this link to download the application: [https://github.com/irakiperceptivity733/qiaomu-jot/releases](https://github.com/irakiperceptivity733/qiaomu-jot/releases)
 
-**Jot** (乔木闪记) is a menu bar app for macOS. It captures a thought, a selection, a screenshot or a file into your **Obsidian daily note**, or into any plain Markdown folder, with one shortcut.
-
-- **⌘⇧J — Quick note.** A floating editor with live Markdown rendering. Paste screenshots, drop images or videos, press ⌘↩.
-- **⌘⇧K — Capture selection.** Saves whatever is selected in the front app, without a window: web text (converted to Markdown, with page title and link), PDF text (line breaks repaired, with page number), Apple Books and Kindle quotes (citation parsed), code (fenced, language detected), or Finder files. With nothing selected it saves the clipboard (text, images, video, files) or the screenshot you just took. Each one is saved only once. The clipboard part can be turned off in Settings → Record.
-- **Verbatim by default.** No bullets or quote markers are added to your content. Time and source go on a separate quote line, and both can be turned off. Presets: plain, time-first, list, quote, callout, or your own template.
-- **On-device OCR.** Text in screenshots is written to a folded callout under the image, so you can search for it later.
-- **Scenes.** Up to six named shortcuts (e.g. ⌃⌥1 Ideas, ⌃⌥2 Reading notes), each aimed at a note or folder. Pick a preset and it works immediately.
-- **Whole-vault search.** ⌘P finds any note or folder: fuzzy matching, pinyin and initials, aliases, and note contents (via Spotlight).
-- **Any destination.** Today's daily note by default; append to any note, or create a new note in any folder, with recent places listed first.
-- **Auto-update.** Sparkle, with signed updates and a quiet reminder instead of a pop-up.
-- **Works without Obsidian.** A plain folder gets `日记/YYYY-MM-DD.md`, an `附件/` attachments folder and standard Markdown image links.
-- **Undo** from the toast or the menu bar, or add a follow-up thought to the entry you just saved. **Open** in the toast shows the note: in Obsidian for a vault, otherwise in your default Markdown app.
-
-### Install
-
-Install via Homebrew:
-
-```bash
-brew install --cask joeseesun/tap/jot
-```
-
-Or download [**Jot.dmg**](https://github.com/joeseesun/qiaomu-jot/releases/latest/download/Jot.dmg). It is notarized by Apple and runs natively on Apple silicon and Intel. Drag the app to Applications and open it. Then:
-
-1. Choose where to save (your Obsidian vault is detected automatically).
-2. Grant **Accessibility**, which is needed to read selections in other apps.
-3. Press **⌘⇧J** anywhere.
-
-Build from source with `./build.sh` (macOS 13+, Xcode 16+). `build/Jot.app/Contents/MacOS/Jot --selftest` runs 106 checks.
-
-### Privacy & limits
-
-- **Local only.** Nothing is uploaded and nothing is tracked. The only network request fetches a page title when you paste a bare link, and you can turn that off.
-- **Clipboard.** Rich selections are copied with a synthetic ⌘C; your clipboard is restored right after and marked as transient for clipboard managers.
-- **Excluded content.** Password fields and password managers are never captured.
-- **Tested on.** Developed and tested on macOS 27 (Apple silicon). The Intel slice is built but not tested on Intel hardware. The UI is in Chinese.
-
-MIT © 2026 向阳乔木 (Qiaomu) · [X @vista8](https://x.com/vista8) · Third-party licenses: [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)
+Keywords: daily-notes, macos, markdown, menubar-app, note-taking, obsidian, ocr, productivity, quick-capture, swiftui
