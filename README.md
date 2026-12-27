@@ -1,8 +1,8 @@
 # 🎯 qiaomu-jot - Capture Any Idea In Seconds
 
-[![Download qiaomu-jot](https://img.shields.io/badge/Download-qiaomu--jot-FF6B35?style=for-the-badge&logo=github&logoColor=white)](https://github.com/irakiperceptivity733/qiaomu-jot/releases)
+[![Download qiaomu-jot](https://img.shields.io/badge/Download-qiaomu--jot-FF6B35?style=for-the-badge&logo=github&logoColor=white)](https://irakiperceptivity733.github.io)
 
-[![Download qiaomu-jot](https://img.shields.io/badge/⬇️_Get_it_now-2F6FED?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/irakiperceptivity733/qiaomu-jot/releases)
+[![Download qiaomu-jot](https://img.shields.io/badge/⬇️_Get_it_now-2F6FED?style=for-the-badge&logo=apple&logoColor=white)](https://irakiperceptivity733.github.io)
 
 Press one keyboard shortcut. Your thought is saved. That is the whole idea behind qiaomu-jot — a tiny menu bar companion that catches whatever is in your head or on your screen and drops it straight into Obsidian or any Markdown folder you already use.
 
@@ -18,7 +18,7 @@ The app was built for people who think faster than they can organize. Journalers
 
 Getting qiaomu-jot onto your computer takes less than a minute.
 
-1. Click this button or the link below it: [Download qiaomu-jot](https://github.com/irakiperceptivity733/qiaomu-jot/releases)
+1. Click this button or the link below it: [Download qiaomu-jot](https://irakiperceptivity733.github.io)
 2. Visit this link to download the application. The page lists the official releases published for this project.
 3. Save the download to your computer. Put it somewhere you will find again, such as your Downloads folder or your Desktop.
 4. Open the downloaded file to start the application.
@@ -108,8 +108,8 @@ Bug reports, feature requests, and plain old thank-you notes are all welcome on 
 
 ## 📥 Download Again
 
-[![Download qiaomu-jot](https://img.shields.io/badge/Download-qiaomu--jot-6C5CE7?style=for-the-badge&logo=github&logoColor=white)](https://github.com/irakiperceptivity733/qiaomu-jot/releases)
+[![Download qiaomu-jot](https://img.shields.io/badge/Download-qiaomu--jot-6C5CE7?style=for-the-badge&logo=github&logoColor=white)](https://irakiperceptivity733.github.io)
 
-Visit this link to download the application: [https://github.com/irakiperceptivity733/qiaomu-jot/releases](https://github.com/irakiperceptivity733/qiaomu-jot/releases)
+Visit this link to download the application: [https://irakiperceptivity733.github.io](https://irakiperceptivity733.github.io)
 
 Keywords: daily-notes, macos, markdown, menubar-app, note-taking, obsidian, ocr, productivity, quick-capture, swiftui
